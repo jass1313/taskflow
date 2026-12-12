@@ -1,0 +1,8 @@
+node_modules/
+.expo/
+dist/
+.env
+__pycache__/
+*.db
+.venv/
+.pytest_cache/
